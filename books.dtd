@@ -1,0 +1,8 @@
+<!ELEMENT Books (Book+)>
+<!ELEMENT Book (Title, AuthorName, ISBN_number, PublisherName, Edition, Price)>
+<!ELEMENT Title (#PCDATA)>
+<!ELEMENT AuthorName (#PCDATA)>
+<!ELEMENT ISBN_number (#PCDATA)>
+<!ELEMENT publisher_name (#PCDATA)>
+<!ELEMENT edition (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
